@@ -1,0 +1,36 @@
+# Python & Environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+.env
+
+# Data & Outputs
+data/raw/
+data/processed/
+data/logs/
+*.faiss
+*.pkl
+*.sqlite3
+*.db
+
+# Testing & Linting
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+.tox/
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Note: uv.lock is intentionally NOT ignored so that dependency versions 
+# are deterministically tracked across environments.
